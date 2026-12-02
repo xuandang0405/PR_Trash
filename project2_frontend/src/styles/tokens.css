@@ -1,0 +1,73 @@
+:root {
+  /* Color System: Environmental & Material Sorting Palette */
+  --color-bg: #f6f6f3;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #efefe9;
+  --color-border: #d8d9d2;
+  --color-border-strong: #8d938b;
+
+  --color-text: #181c19;
+  --color-text-secondary: #4e5650;
+  --color-text-inverse: #ffffff;
+
+  --color-primary: #1b4332;
+  --color-primary-hover: #143326;
+  --color-primary-subtle: #e7f0ec;
+
+  /* Semantic Status Colors (AA contrast compliant) */
+  --color-success: #1b5e43;
+  --color-success-bg: #edf7f2;
+  --color-success-border: #9bc8b5;
+
+  --color-warning: #8a4b14;
+  --color-warning-bg: #fdf5ec;
+  --color-warning-border: #dfc09d;
+
+  --color-neutral-tag: #3f4641;
+  --color-neutral-tag-bg: #f0f1ee;
+  --color-neutral-tag-border: #c5c8c2;
+
+  --color-error: #a61d1d;
+  --color-error-bg: #fdf2f2;
+  --color-error-border: #e5b3b3;
+
+  --color-bar-primary: #1b4332;
+  --color-bar-secondary: #9aa39d;
+  --color-bar-track: #e6e7e2;
+
+  /* Typography System */
+  --font-sans: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.625rem;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+
+  /* Spacing System */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Border & Radius System */
+  --border-width: 1px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Motion */
+  --duration-fast: 140ms;
+  --duration-base: 200ms;
+  --easing-standard: ease;
+
+  /* Layout */
+  --container-max: 1120px;
+}

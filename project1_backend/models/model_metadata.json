@@ -1,0 +1,24 @@
+{
+  "model_name": "EfficientNet-B0 (Fine-tuned)",
+  "experiment_selected": "Thử nghiệm 3",
+  "architecture": "efficientnet_b0",
+  "model_file": "waste_classifier_efficientnet_b0.pth",
+  "model_size_mb": 15.61,
+  "num_classes": 7,
+  "class_names": [
+    "biological",
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "img_size": 224,
+  "test_accuracy": 0.9461,
+  "test_macro_f1": 0.9478,
+  "test_macro_precision": 0.9474,
+  "test_macro_recall": 0.9486,
+  "avg_inference_ms_cpu": 28.89,
+  "avg_inference_ms_gpu": 10.74
+}

@@ -1,0 +1,32 @@
+{
+  "raw_images": 8162,
+  "corrupted_images": 0,
+  "duplicate_images_removed": 0,
+  "cross_class_duplicate_hashes": 0,
+  "clean_images": 8162,
+  "num_classes": 7,
+  "class_names": [
+    "biological",
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "imbalance_ratio": 3.83,
+  "split_counts": {
+    "train": 5713,
+    "test": 1225,
+    "val": 1224
+  },
+  "per_class_clean_counts": {
+    "biological": 699,
+    "cardboard": 1411,
+    "glass": 1736,
+    "metal": 930,
+    "paper": 1336,
+    "plastic": 1597,
+    "trash": 453
+  }
+}

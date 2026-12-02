@@ -1,0 +1,18 @@
+{
+  "name": "TN1: Đặc trưng thủ công + SVM",
+  "best_classifier": "SVM-RBF (C=5, balanced)",
+  "accuracy": 0.6612,
+  "macro_precision": 0.6662,
+  "macro_recall": 0.6374,
+  "macro_f1": 0.6431,
+  "per_class_f1": {
+    "biological": 0.7359,
+    "cardboard": 0.7812,
+    "glass": 0.6642,
+    "metal": 0.5292,
+    "paper": 0.6456,
+    "plastic": 0.6314,
+    "trash": 0.5143
+  },
+  "model_size_mb": 15.3
+}

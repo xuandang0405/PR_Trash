@@ -1,0 +1,16 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Frontend dependencies & build artifacts
+project2_frontend/node_modules/
+project2_frontend/dist/
+
+# Temp & OS files
+.DS_Store
+Thumbs.db
+*.log
